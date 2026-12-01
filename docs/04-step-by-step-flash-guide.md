@@ -1,5 +1,11 @@
 # Step-by-step: patching and flashing the P100 vBIOS
 
+> **Update:** stock nvflash refuses modified Pascal images ("BIOS Cert 2.0 Verification
+> Error"), so the nvflash steps below would abort, and the PCI checksums are valid and must be
+> re-fixed when a patched image is written with an SPI programmer. See
+> `07-review-of-earlier-findings.md`, and `05-board-map-and-vbios-chip.md` for the chip and
+> programmer setup.
+
 This guide walks through the full process — from backing up the original ROMs
 to validating the patched card — in plain language. It is written for someone
 who has never flashed a GPU before. Read it top to bottom before touching

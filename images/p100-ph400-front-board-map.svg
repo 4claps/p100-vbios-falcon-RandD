@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1720 860" role="img" aria-label="Front side of the Tesla P100 PH400 board: power input on the left, 9-phase VRM bank, GP100 GPU package in the centre, 7-phase VRM bank, unpopulated display footprints at the bracket end. PCIe x16 contacts on the top edge, NVLink bridge contacts on the bottom edge. The vBIOS flash U12 is marked below the GPU next to crystal Y1.">
+      <style>text{font-family:Figtree,Helvetica,Arial,sans-serif;fill:#15171a;paint-order:stroke;stroke:#ffffff;stroke-width:4px}</style><rect width="1720" height="860" fill="#ffffff"/><defs>
+        <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
+        <g id="choke-a"><rect width="95" height="56" rx="4" fill="#ffffff" stroke="#2a2e33" stroke-width="1.5"/><rect x="-48" y="12" width="32" height="32" rx="2" fill="none" stroke="#2a2e33"/><rect x="104" y="14" width="26" height="28" rx="2" fill="none" stroke="#2a2e33"/></g>
+        <g id="choke-b"><rect width="100" height="55" rx="4" fill="#ffffff" stroke="#2a2e33" stroke-width="1.5"/><rect x="-40" y="12" width="32" height="31" rx="2" fill="none" stroke="#2a2e33"/></g>
+      </defs>
+      <g transform="translate(60,110)" color="#15171a">
+        <!-- board -->
+        <rect x="0" y="20" width="1600" height="630" rx="12" fill="#f2f4f3" stroke="#2a2e33" stroke-width="2.5"/>
+        <text x="190" y="58" font-size="13" fill="#5b6168" style="fill:#5b6168">180-1H400-0AAB-C02</text>
+
+        <!-- PCIe x16 on top edge -->
+        <rect x="839" y="20" width="398" height="26" fill="#d99a2b" opacity=".9"/>
+        <rect x="1247" y="20" width="69" height="26" fill="#d99a2b" opacity=".9"/>
+        <!-- NVLink contacts on bottom edge -->
+        <rect x="839" y="624" width="336" height="26" fill="#d99a2b" opacity=".55"/>
+        <rect x="1295" y="624" width="260" height="26" fill="#d99a2b" opacity=".55"/>
+
+        <!-- power input -->
+        <rect x="-26" y="388" width="78" height="136" rx="4" fill="#ffffff" stroke="#2a2e33" stroke-width="2"/>
+        <g fill="none" stroke="#2a2e33" stroke-width="1.5">
+          <circle cx="0" cy="408" r="9"/><circle cx="26" cy="408" r="9"/><circle cx="0" cy="440" r="9"/><circle cx="26" cy="440" r="9"/>
+          <circle cx="0" cy="472" r="9"/><circle cx="26" cy="472" r="9"/><circle cx="0" cy="504" r="9"/><circle cx="26" cy="504" r="9"/>
+        </g>
+        <g fill="none" stroke="#d99a2b" stroke-width="3">
+          <circle cx="62" cy="540" r="8"/><circle cx="88" cy="540" r="8"/><circle cx="114" cy="540" r="8"/><circle cx="140" cy="540" r="8"/>
+          <circle cx="62" cy="568" r="8"/><circle cx="88" cy="568" r="8"/><circle cx="114" cy="568" r="8"/><circle cx="140" cy="568" r="8"/>
+          <circle cx="178" cy="540" r="8"/><circle cx="204" cy="540" r="8"/><circle cx="230" cy="540" r="8"/>
+          <circle cx="178" cy="568" r="8"/><circle cx="204" cy="568" r="8"/><circle cx="230" cy="568" r="8"/>
+        </g>
+        <rect x="100" y="160" width="60" height="60" rx="4" fill="#ffffff" stroke="#2a2e33" stroke-width="1.5"/><text x="130" y="195" font-size="13" text-anchor="middle">R36</text>
+        <rect x="140" y="425" width="50" height="45" rx="4" fill="#ffffff" stroke="#2a2e33" stroke-width="1.5"/><text x="165" y="452" font-size="13" text-anchor="middle">R68</text>
+        <g fill="#ffffff" stroke="#2a2e33" stroke-width="1.5">
+          <circle cx="152" cy="128" r="17"/><circle cx="208" cy="160" r="17"/><circle cx="190" cy="232" r="17"/><circle cx="142" cy="292" r="17"/><circle cx="142" cy="352" r="17"/>
+        </g>
+        <rect x="200" y="80" width="48" height="20" rx="2" fill="#ffffff" stroke="#2a2e33" stroke-width="1.5"/>
+        <g fill="#2a2e33"><circle cx="210" cy="90" r="3"/><circle cx="220" cy="90" r="3"/><circle cx="230" cy="90" r="3"/><circle cx="240" cy="90" r="3"/></g>
+        <text x="258" y="95" font-size="13">J12 fan</text>
+
+        <!-- VRM bank A: 9 phases -->
+        <rect x="515" y="95" width="45" height="30" rx="3" fill="#ffffff" stroke="#2a2e33" stroke-width="1.5"/>
+        <rect x="515" y="135" width="45" height="30" rx="3" fill="#ffffff" stroke="#2a2e33" stroke-width="1.5"/>
+        <text x="537" y="88" font-size="12" text-anchor="middle">R33 ×2</text>
+        <use href="#choke-a" x="640" y="78"/><use href="#choke-a" x="640" y="140"/><use href="#choke-a" x="640" y="202"/>
+        <use href="#choke-a" x="640" y="264"/><use href="#choke-a" x="640" y="326"/><use href="#choke-a" x="640" y="388"/>
+        <use href="#choke-a" x="640" y="450"/><use href="#choke-a" x="640" y="512"/><use href="#choke-a" x="640" y="574"/>
+
+        <!-- GPU -->
+        <rect x="845" y="165" width="350" height="335" rx="4" fill="#ffffff" stroke="#2a2e33" stroke-width="2"/>
+        <rect x="870" y="200" width="290" height="250" rx="10" fill="#2f7d74"/>
+        <rect x="888" y="215" width="254" height="205" rx="8" fill="#d9dde0"/>
+        <text x="1015" y="310" font-size="22" font-weight="800" text-anchor="middle" style="stroke:#d9dde0">GP100</text>
+        <text x="1015" y="336" font-size="14" text-anchor="middle" style="stroke:#d9dde0">die + 4× HBM2</text>
+        <text x="1015" y="485" font-size="14" text-anchor="middle">G1 · stiffener frame</text>
+
+        <!-- VRM bank B: 7 phases -->
+        <use href="#choke-b" x="1285" y="120"/><use href="#choke-b" x="1285" y="181"/><use href="#choke-b" x="1285" y="242"/>
+        <use href="#choke-b" x="1285" y="303"/><use href="#choke-b" x="1285" y="364"/><use href="#choke-b" x="1285" y="425"/>
+        <use href="#choke-b" x="1285" y="486"/>
+
+        <!-- bracket end: unpopulated display footprints -->
+        <g fill="none" stroke="#2a2e33" stroke-width="1.5" stroke-dasharray="5 4">
+          <rect x="1498" y="40" width="72" height="90"/><rect x="1500" y="178" width="62" height="108"/>
+          <rect x="1528" y="304" width="52" height="108"/><rect x="1500" y="444" width="76" height="118"/>
+        </g>
+        <text x="1534" y="92" font-size="12" text-anchor="middle">J4</text><text x="1531" y="236" font-size="12" text-anchor="middle">J3</text>
+        <text x="1554" y="362" font-size="12" text-anchor="middle">J2</text><text x="1538" y="508" font-size="12" text-anchor="middle">J1</text>
+        <g fill="#d99a2b">
+          <circle cx="1440" cy="168" r="4"/><circle cx="1452" cy="168" r="4"/><circle cx="1464" cy="168" r="4"/><circle cx="1476" cy="168" r="4"/><circle cx="1488" cy="168" r="4"/>
+          <circle cx="1440" cy="192" r="4"/><circle cx="1452" cy="192" r="4"/><circle cx="1464" cy="192" r="4"/><circle cx="1476" cy="192" r="4"/><circle cx="1488" cy="192" r="4"/>
+          <circle cx="1440" cy="216" r="4"/><circle cx="1452" cy="216" r="4"/><circle cx="1464" cy="216" r="4"/><circle cx="1476" cy="216" r="4"/><circle cx="1488" cy="216" r="4"/>
+          <circle cx="1440" cy="240" r="4"/><circle cx="1452" cy="240" r="4"/><circle cx="1464" cy="240" r="4"/><circle cx="1476" cy="240" r="4"/><circle cx="1488" cy="240" r="4"/>
+          <circle cx="1440" cy="264" r="4"/><circle cx="1452" cy="264" r="4"/><circle cx="1464" cy="264" r="4"/><circle cx="1476" cy="264" r="4"/><circle cx="1488" cy="264" r="4"/>
+          <circle cx="1440" cy="288" r="4"/><circle cx="1452" cy="288" r="4"/><circle cx="1464" cy="288" r="4"/><circle cx="1476" cy="288" r="4"/><circle cx="1488" cy="288" r="4"/>
+        </g>
+
+        <!-- screw holes: heatsink (ring) and die bracket (blue) -->
+        <g fill="#ffffff" stroke="#d99a2b" stroke-width="4">
+          <circle cx="38" cy="315" r="9"/><circle cx="490" cy="72" r="9"/><circle cx="1375" cy="108" r="9"/><circle cx="1540" cy="40" r="9"/>
+          <circle cx="485" cy="320" r="9"/><circle cx="800" cy="320" r="9"/><circle cx="1225" cy="330" r="9"/>
+          <circle cx="482" cy="606" r="9"/><circle cx="800" cy="540" r="9"/><circle cx="1428" cy="580" r="9"/><circle cx="38" cy="610" r="9"/>
+          <circle cx="800" cy="128" r="9"/>
+        </g>
+        <g fill="#ffffff" stroke="#0a5cff" stroke-width="4">
+          <circle cx="1005" cy="135" r="9"/><circle cx="1210" cy="133" r="9"/><circle cx="1020" cy="545" r="9"/><circle cx="1240" cy="548" r="9"/>
+        </g>
+
+        <!-- U10 power part -->
+        <rect x="1322" y="580" width="24" height="20" fill="#ffffff" stroke="#2a2e33" stroke-width="1.5"/>
+        <text x="1360" y="596" font-size="13">U10</text>
+
+        <!-- Y1 + U12 vBIOS -->
+        <rect x="1168" y="553" width="20" height="14" rx="2" fill="#ffffff" stroke="#2a2e33" stroke-width="1.5"/>
+        <text x="1160" y="565" font-size="13" text-anchor="end">Y1</text>
+        <rect x="1176" y="578" width="30" height="26" rx="2" fill="#e6261f" stroke="#e6261f"/>
+        <g fill="#e6261f"><rect x="1168" y="581" width="8" height="3"/><rect x="1168" y="587" width="8" height="3"/><rect x="1168" y="593" width="8" height="3"/><rect x="1168" y="599" width="8" height="3"/>
+          <rect x="1206" y="581" width="8" height="3"/><rect x="1206" y="587" width="8" height="3"/><rect x="1206" y="593" width="8" height="3"/><rect x="1206" y="599" width="8" height="3"/></g>
+        <circle cx="1182" cy="583" r="2.6" fill="#ffffff"/>
+        <circle cx="1191" cy="591" r="34" fill="none" stroke="#e6261f" stroke-width="2.5"/>
+      </g>
+
+      <!-- callouts outside the board (absolute coordinates) -->
+      <g color="#15171a" stroke="currentColor" stroke-width="1.5" fill="none">
+        <line x1="1100" y1="62" x2="1100" y2="126" marker-end="url(#ah)"/>
+        <line x1="1100" y1="808" x2="1100" y2="762" marker-end="url(#ah)"/>
+        <line x1="36" y1="586" x2="36" y2="636" marker-end="url(#ah)"/>
+        <line x1="1640" y1="62" x2="1610" y2="140" marker-end="url(#ah)"/>
+        <line x1="745" y1="62" x2="745" y2="180" marker-end="url(#ah)"/>
+        <line x1="1395" y1="62" x2="1395" y2="222" marker-end="url(#ah)"/>
+      </g>
+      <g color="#e6261f" stroke="currentColor" stroke-width="2.5" fill="none">
+        <path d="M1251,735 L1251,812" marker-start="url(#ah)"/>
+      </g>
+      <text x="1100" y="50" font-size="15" text-anchor="middle" font-weight="600">PCIe 3.0 x16 contacts</text>
+      <text x="1100" y="828" font-size="15" text-anchor="middle">NVLink bridge contacts (Quadro GP100 layout, unused)</text>
+      <text x="745" y="50" font-size="15" text-anchor="middle" font-weight="600">VRM bank A · 9 phases</text>
+      <text x="1395" y="50" font-size="15" text-anchor="middle" font-weight="600">VRM bank B · 7 phases</text>
+      <text x="1640" y="50" font-size="15" text-anchor="middle">bracket end</text>
+      <text x="36" y="578" font-size="15" text-anchor="start" font-weight="600">8-pin EPS 12 V</text>
+      <text x="1251" y="836" font-size="17" text-anchor="middle" font-weight="800" style="fill:#e6261f">U12 vBIOS flash</text>
+      <text x="1251" y="856" font-size="14" text-anchor="middle">W25Q40EW · 1.8 V · SOIC8 · pin 1 at the dot</text>
+    </svg>

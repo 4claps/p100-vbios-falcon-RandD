@@ -89,6 +89,27 @@ themselves are not redistributed here).
    conservative 1450 MHz first stage is also specified. Exact byte patches with
    offsets and before/after values: `docs/02-perf-table-analysis.md` §8.
 
+5. **The vBIOS chip is U12 on the front side**, a Winbond W25Q40EW (4 Mbit, **1.8 V**,
+   SOIC-8) just below the GPU package beside crystal Y1, reachable with the heatsink off.
+   Read it with a CH341A, a 1.8 V adapter and a SOIC-8 clip. Board map and part list:
+   `docs/05-board-map-and-vbios-chip.md`.
+
+6. **The software clock offset from issue #3 does not work on Tesla P100.** The driver
+   reports an offset range of [0, 0] and rejects a +13 MHz request, while a CMP 100-100
+   gets −1800/+1200. The vBIOS edit remains the only route. The CMP result does show GP100
+   silicon running at 1518 MHz, so a raised ceiling looks reachable.
+   *(Details: `docs/06-gpc-vf-offset-test.md`.)*
+
+7. **Corrections to docs 01, 02 and 04.** The table work is confirmed by an independent
+   parser. But the "encrypted partition" at `0xfe00` is the compressed UEFI GOP image, the
+   PCI checksums are valid (a programmer-written patch must re-fix them), and stock nvflash
+   refuses modified Pascal images, so the doc 04 nvflash flow would abort: use an SPI
+   programmer. *(Details: `docs/07-review-of-earlier-findings.md`.)*
+
+8. **Related Tesla M10 notes:** no software clock control, dies held at 1150–1163 MHz under
+   load at 35 of 53 W, and an x16 slot doubles aggregate PCIe bandwidth across the four dies.
+   *(Details: `docs/08-tesla-m10-clock-notes.md`.)*
+
 ---
 
 ## Repository structure
@@ -103,8 +124,14 @@ themselves are not redistributed here).
 │   │                                  Memory Clock / OC / Power Policy tables, cap
 │   │                                  analysis, and the hardware-safe patch spec
 │   ├── 03-bit-perf-ptrs.md          — BIT PERF_PTRS (token 0x50) pointer map, all cards
-│   └── 04-step-by-step-flash-guide.md — plain-language step-by-step: backup, patch,
-│                                      flash, validate, rollback
+│   ├── 04-step-by-step-flash-guide.md — plain-language step-by-step: backup, patch,
+│   │                                  flash, validate, rollback
+│   ├── 05-board-map-and-vbios-chip.md — where the vBIOS chip (U12) is, board map, parts
+│   ├── 06-gpc-vf-offset-test.md     — software clock offset test (issue #3) on Tesla P100
+│   ├── 07-review-of-earlier-findings.md — independent check and corrections to 01/02/04
+│   └── 08-tesla-m10-clock-notes.md  — related: Tesla M10 clock limits and PCIe bandwidth
+├── images/
+│   └── p100-ph400-front-board-map.svg — front-side board map with U12 marked
 ├── data/
 │   ├── perf-ptrs.json               — raw BIT PERF_PTRS pointer data (4 cards)
 │   └── SHA256SUMS                   — checksums of the analyzed ROM files
@@ -129,6 +156,8 @@ canary checks around every step) is the right discipline for the flash procedure
 ## Reading order
 
 1. This README.
+   Then `docs/07-review-of-earlier-findings.md` for the corrections, and
+   `docs/05-board-map-and-vbios-chip.md` before touching hardware.
 2. `docs/04-step-by-step-flash-guide.md` — the plain-language step-by-step guide.
 3. `docs/02-perf-table-analysis.md` — where the caps are and how to lift them safely.
 4. `docs/01-falcon-pmu-analysis.md` — why the only real "hard stop" is the encrypted
